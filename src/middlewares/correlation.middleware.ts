@@ -10,5 +10,4 @@ export const attachCorrelationMiddlware = (req: Request, res: Response, next: Ne
         next();
     })
 
-    next();
 }
